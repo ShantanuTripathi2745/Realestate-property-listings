@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeEstates | Premium Real Estate</title>
+    <meta name="description" content="Discover ultra-luxury homes, penthouses, and estates worldwide.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Luxe<span>Estates.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="btn-outline">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2000&auto=format&fit=crop" alt="Luxury Villa">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="fade-up">Extraordinary Homes<br>for <span>Extraordinary Lives</span>.</h1>
+            <p class="fade-up delay-1">Discover the most exclusive real estate portfolio in the world. Unparalleled luxury, design, and location.</p>
+            
+            <!-- Search Glass -->
+            <div class="search-glass fade-up delay-2">
+                <div class="search-field">
+                    <label>Location</label>
+                    <input type="text" id="search-location" placeholder="e.g. Beverly Hills">
+                </div>
+                <div class="search-field border-left">
+                    <label>Property Type</label>
+                    <select id="search-type">
+                        <option value="all">All Types</option>
+                        <option value="villa">Villa</option>
+                        <option value="penthouse">Penthouse</option>
+                        <option value="estate">Estate</option>
+                    </select>
+                </div>
+                <button class="btn-primary" id="search-btn"><i class="fas fa-search"></i> Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section id="featured" class="featured">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Exquisite Properties</h2>
+                <p>A curated selection of our finest listings, ready for your ownership.</p>
+            </div>
+            
+            <div class="properties-grid" id="properties-grid">
+                <!-- Injected via JavaScript -->
+            </div>
+            
+            <div class="center-btn mt-5 fade-in">
+                <a href="#" class="btn-secondary">View All Properties</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Section -->
+    <section id="about" class="about-banner">
+        <div class="banner-img">
+            <img src="https://images.unsplash.com/photo-1613490908578-79c21b5f6759?q=80&w=1600&auto=format&fit=crop" alt="Modern Interior">
+        </div>
+        <div class="banner-content">
+            <h2 class="fade-in">Redefining the standard of luxury living.</h2>
+            <p class="fade-in">With over two decades of experience in the ultra-luxury real estate market, LuxeEstates provides an unparalleled level of service, discretion, and market insight.</p>
+            <a href="#" class="btn-primary fade-in">Learn Our Story</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2>Luxe<span>Estates.</span></h2>
+                <p>The finest properties around the globe, brought to you by the leading name in luxury real estate.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Properties</h3>
+                <ul>
+                    <li><a href="#">Los Angeles</a></li>
+                    <li><a href="#">New York</a></li>
+                    <li><a href="#">Miami</a></li>
+                    <li><a href="#">Dubai</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-phone-alt"></i> +1 (800) 123-LUXE</p>
+                <p><i class="fas fa-envelope"></i> inquiries@luxeestates.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> 90210 Beverly Boulevard, CA</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LuxeEstates. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
